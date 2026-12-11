@@ -40,5 +40,5 @@ I build hands-on experience in threat detection, alert triage, and incident resp
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin)
-- ✉️ Email: your.email@example.com
+- 💼 LinkedIn: (https://www.linkedin.com/in/thomas-anselin-9222b1246/)
+- ✉️ Email: thomas.ft.anselin@gmail.com
