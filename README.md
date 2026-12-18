@@ -14,7 +14,7 @@ I build hands-on experience in threat detection, alert triage, and incident resp
 | [🕵️ Penetration Test Report](projects/penetration-test-report) | Full-scope pen test of a theoretical corporation's network and web apps, with remediation recommendations | NIST, OWASP, MITRE ATT&CK |
 | [📊 Splunk Security Monitoring](projects/splunk-security-monitoring) | SOC simulation: investigated a suspected attack by analyzing server logs, building alerts and dashboards | Splunk |
 | [🌐 Network Analysis](projects/network-analysis) | Captured and analyzed traffic across TCP/IP, DNS, DHCP, HTTP, FTP, ARP, and Kerberos | Wireshark |
-| [AWS Lambda: Serverless](./AWS%20Lambda) | Python Lambda, IAM, CloudWatch | Cloud |
+| [AWS Lambda: Serverless](projects/aws-lambda-serverless-foundations) | Python Lambda, IAM, CloudWatch | Cloud |
 
 ---
 
